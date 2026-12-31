@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Cartowise</title>
+  <meta name="description" content="Cartowise is an offline-first geography learning app built by BaselineCraft. It collects no personal data, uses no accounts, and includes zero ads or analytics SDKs.">
+  <link rel="canonical" href="https://cartowise.com/privacy">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Cartowise">
+  <meta property="og:title" content="Privacy Policy — Cartowise">
+  <meta property="og:description" content="Cartowise collects no personal data, requires no account, and runs 100% offline on your device.">
+  <meta property="og:url" content="https://cartowise.com/privacy">
+  <meta property="og:image" content="https://cartowise.com/assets/og-card.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Privacy Policy — Cartowise">
+  <meta name="twitter:description" content="Cartowise collects no personal data, requires no account, and runs 100% offline on your device.">
+  <meta name="twitter:image" content="https://cartowise.com/assets/og-card.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/">
+        <img class="brand-icon" src="/assets/icon-512.png" alt="" width="32" height="32">
+        <span class="brand-name">Cartowise</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="/#overview">Overview</a>
+        <a href="/#curriculum">Curriculum</a>
+        <a href="/privacy" aria-current="page">Privacy</a>
+        <a href="/support">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container container--narrow">
+        <p class="kicker">Legal</p>
+        <h1 class="page-title">Privacy Policy</h1>
+        <p class="page-meta">Effective date: December 31, 2026 &middot; Developer: BaselineCraft &middot; App: Cartowise (Android &amp; iOS)</p>
+      </div>
+    </section>
+
+    <div class="page-body">
+      <div class="container container--narrow">
+        <div class="tldr-panel" role="note" aria-label="Privacy summary">
+          <p class="tldr-label">The short version</p>
+          <p>Cartowise collects <strong>zero personal data</strong>. There are no accounts, no ads, no analytics, no crash-reporting SDKs, and no servers operated by BaselineCraft. Your learning history stays on your device unless you choose to back it up yourself or through your phone's built-in backup service.</p>
+        </div>
+
+        <article class="prose">
+          <section id="no-collection">
+            <h2>1. No Data Collection or Tracking</h2>
+            <p>Cartowise is designed to work completely offline. We do not ask you to create an account, sign in, or provide your name, email address, location, or any other personal information to use the app.</p>
+            <ul>
+              <li><strong>Android:</strong> Cartowise does not request the <code>INTERNET</code> permission, so the app cannot transmit data over the network.</li>
+              <li><strong>iOS:</strong> Our App Store privacy manifest (<code>PrivacyInfo.xcprivacy</code>) declares zero tracking (<code>NSPrivacyTracking = false</code>), zero tracking domains, and zero collected data types. It only declares standard platform API reasons required by Apple for local file timestamps and system boot-time measurement used by local scheduling and database libraries.</li>
+              <li><strong>No ads or analytics:</strong> Cartowise contains no advertising networks, behavioral trackers, device fingerprinting, or third-party analytics or crash-reporting libraries.</li>
+            </ul>
+          </section>
+
+          <section id="local-storage">
+            <h2>2. Data Stored Locally on Your Device</h2>
+            <p>To support spaced-repetition learning and save your progress between sessions, Cartowise stores the following information strictly inside the app's private storage on your device:</p>
+            <ul>
+              <li><strong>Learning progress:</strong> FSRS-5 scheduling state (difficulty, stability, due dates, lapse counts), mastery tiers, completed lessons, and review logs for your study sessions.</li>
+              <li><strong>Study preferences:</strong> Your daily lesson goal, streak counts, active study days, target retention setting, and daily reminder schedule preferences.</li>
+              <li><strong>Offline map &amp; curriculum assets:</strong> Bundled public-domain Natural Earth vector geometry and curriculum definitions shipped directly inside the app package.</li>
+            </ul>
+            <p>This local data is never sent to BaselineCraft.</p>
+          </section>
+
+          <section id="backups">
+            <h2>3. Optional Backups You Control</h2>
+            <p>You can preserve or move your Cartowise progress in two optional ways—neither of which sends data to BaselineCraft:</p>
+            <ul>
+              <li><strong>Manual JSON Export &amp; Import:</strong> From Settings, you can export a portable <code>.json</code> backup file to any location you choose (via the Android Storage Access Framework or iOS Files) and later import it on the same device or another Android or iOS device. That file contains only your local learning progress and preferences described in Section 2.</li>
+              <li><strong>Operating System Cloud Backups:</strong> Cartowise participates in standard platform backup features when you have them enabled on your device—<strong>Android Auto Backup &amp; Device Transfer</strong> (managed by Google) and <strong>iOS iCloud Backup &amp; Quick Start</strong> (managed by Apple). Those backups include your Cartowise progress database and preferences file, are governed by Google's or Apple's privacy terms, and are never accessible to BaselineCraft. You can turn them off anytime in your device settings.</li>
+            </ul>
+          </section>
+
+          <section id="permissions">
+            <h2>4. Optional Device Permissions</h2>
+            <p>Cartowise asks for only one optional runtime permission:</p>
+            <ul>
+              <li><strong>Notifications (optional):</strong> Requested only if you turn on Daily Study Reminders in Settings. Reminders are scheduled locally on your device using Android WorkManager or iOS <code>UNUserNotificationCenter</code>—there are no remote push servers or push tokens. Locked-screen notification previews use generic reminder text so your streak, due counts, and unit names stay private.</li>
+            </ul>
+          </section>
+
+          <section id="third-party">
+            <h2>5. Third-Party Services &amp; This Website</h2>
+            <p>The Cartowise mobile apps do not connect to third-party web services. However, two external platforms are involved outside the app's study loop:</p>
+            <ul>
+              <li><strong>App distribution:</strong> When you install or update Cartowise through Google Play or the Apple App Store, Google or Apple may process information associated with your download or purchase under their own privacy policies.</li>
+              <li><strong>This website (<code>cartowise.com</code>):</strong> This static website uses no tracking cookies, advertising scripts, or web analytics. It is hosted on GitHub Pages, which may receive standard HTTP request metadata (such as IP address, browser user agent, and requested URL) to deliver pages securely over HTTPS and protect against abuse. Pages also load the <code>Fraunces</code> and <code>Plus Jakarta Sans</code> webfonts from Google Fonts, which receives a standard stylesheet/font request from your browser.</li>
+            </ul>
+          </section>
+
+          <section id="children">
+            <h2>6. Children's Privacy</h2>
+            <p>Because Cartowise collects no personal data, requires no accounts, and displays no ads or third-party tracking, it does not knowingly collect personal information from anyone, including children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+          </section>
+
+          <section id="deletion">
+            <h2>7. Deleting Your Data</h2>
+            <p>Because all learning data is stored under your control, you can delete it at any time without contacting us:</p>
+            <ul>
+              <li><strong>On your device:</strong> Uninstall Cartowise (or clear app storage in Android Settings) to permanently delete your local database, review logs, and preferences.</li>
+              <li><strong>In your backups:</strong> If you exported a manual <code>.json</code> backup file, delete it wherever you saved it. If you use Android Auto Backup or iOS iCloud Backup, you can remove Cartowise's backup data inside your device's Google or iCloud backup settings.</li>
+            </ul>
+          </section>
+
+          <section id="changes">
+            <h2>8. Changes to This Policy</h2>
+            <p>If Cartowise's privacy practices ever change—for example, if we add optional cloud sync or other online features—we will update this page with a revised effective date before those changes take effect in the app. You can always review the current version at <a href="https://cartowise.com/privacy">https://cartowise.com/privacy</a>.</p>
+          </section>
+
+          <section id="contact">
+            <h2>9. Contact</h2>
+            <p>If you have any questions about this Privacy Policy or Cartowise's privacy practices, please email BaselineCraft at <a href="mailto:support@cartowise.com">support@cartowise.com</a>.</p>
+          </section>
+        </article>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <a class="brand" href="/">
+          <img class="brand-icon" src="/assets/icon-512.png" alt="" width="28" height="28">
+          <span class="brand-name">Cartowise</span>
+        </a>
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="/">Home</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/support">Support</a>
+          <a href="mailto:support@cartowise.com">support@cartowise.com</a>
+        </nav>
+      </div>
+      <div class="footer-meta">
+        <span>&copy; 2026 BaselineCraft. All rights reserved.</span>
+        <span>Map geometry derived from public-domain <a href="https://www.naturalearthdata.com/" rel="noopener">Natural Earth</a> data.</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
